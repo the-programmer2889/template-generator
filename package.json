@@ -1,0 +1,27 @@
+{
+  "name": "template-generator",
+  "version": "1.0.0",
+  "description": "A boilerplate generator",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/the-programmer2889/template-generator.git"
+  },
+  "keywords": [
+    "template",
+    "generator",
+    "boilerplates",
+    "html",
+    "projects",
+    "cli"
+  ],
+  "author": "the-programmer2889",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/the-programmer2889/template-generator/issues"
+  },
+  "homepage": "https://github.com/the-programmer2889/template-generator#readme"
+}
