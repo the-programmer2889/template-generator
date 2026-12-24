@@ -4,6 +4,7 @@ Currently generates boilerplates for:
 -HTML
 
 # Usage
-To use, download the latest release and open up a console.
-In the console, type `.\template-generator.bat help` to get available functions.
+To use, download the latest release .bat file and open Terminal.
+In the Terminal, type `.\template-generator.bat help` to get available functions.
 Use the command `.\template-generator.bat html` to generate an HTML boilerplate and create a file called .html
+More boilerplates will be available in later versions
